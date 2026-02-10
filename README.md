@@ -3,9 +3,6 @@
 A fully responsive restaurant website built with **HTML and CSS only**.  
 No frameworks, no JavaScript — pure semantic code following modern best practices.
 
-![Desktop View](screenshots/desktop.png)
-![Mobile View](screenshots/mobile.png)
-
 ## 📋 Features
 
 - ✅ **Responsive Design**:
@@ -38,6 +35,6 @@ No frameworks, no JavaScript — pure semantic code following modern best practi
 
 
 
-> 🔗 *Replace `osini liyanage` with your actual GitHub username after deployment*
+> 🔗 osini liyanage
 
 ## 📂 Project Structure
